@@ -1,0 +1,85 @@
+@media screen and (max-width:1200px){
+    .container{
+        width: 98% !important;
+    }
+    .nav{
+        --bs-nav-link-padding-x:0px !important;
+        font-size: 16px !important;
+    }
+    nav .collapse .nav-item .collapse{
+        flex-direction: column !important;
+        gap: 5px;
+        margin-top: 10px; 
+        width: stretch;
+    }
+}
+@media screen and (max-width:768px){
+    .card{
+        flex-direction: column !important;
+    }
+    .left{
+        width: 100% !important;
+        max-height: 400px !important;
+    }
+    .left img{
+        max-height: 400px !important;
+        object-fit: fill;
+        border-bottom-left-radius:0 ;
+        border-top-right-radius: 15px;
+    }
+    .review2{
+        width: 94%;
+        bottom: 70%;
+        left: 3%;
+
+    }
+    .right{
+        width: 100% !important;
+        max-height: 950px !important;
+    }
+
+
+
+}
+@media screen and (max-width:450px){
+    .sec4{
+        max-height: 450px !important;
+        overflow-y: scroll;
+    }
+    .review2{
+        width: 94%;
+        bottom: 72%;
+        left: 3%;
+    }
+    .right .title h3{
+        font-size: 20px !important;
+    }
+    .right .items{
+        flex-direction: column-reverse !important;
+        gap: 20px;
+        align-items: normal !important;
+    }
+    .right .title .description{
+        font-size: 12px !important;
+    }
+    .right .items .bottom{
+        align-self: end !important;
+    }
+    .nav2{
+        display:flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    .nav11{
+        display: none;
+    }
+    
+}
+@media screen and (max-width:320px){
+    .review2{
+    width: 94%;
+    bottom: 75%;
+    left: 3%;
+ }
+}
+
