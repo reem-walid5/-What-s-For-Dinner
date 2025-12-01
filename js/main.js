@@ -3,7 +3,7 @@ const recipes =[
     {
         title:"Caesar Salad",
         description:"Classic salad with crispy romaine and creamy dressing",
-        img:"../images/salad9c1.jpeg",
+        img:"./images/salad9c1.jpeg",
         review:"4.4",
         prep:"15 min",
         cook:"0 min",
@@ -24,7 +24,7 @@ const recipes =[
     {
         title:"Classic Beef Burger",
         description:"Juicy homemade burger with all the fixings",
-        img:"../images/burger.jpeg",
+        img:"./images/burger.jpeg",
         review:"4.6",
         prep:"15 min",
         cook:"20 min",
@@ -47,7 +47,7 @@ const recipes =[
     {
         title:"Chicken Stir-Fry",
         description:"Quick and healthy stir-fry with colorful vegetables",
-        img:"../images/rice.jpeg",
+        img:"./images/rice.jpeg",
         review:"4.5",
         prep:"15 min",
         cook:"15 min",
@@ -70,7 +70,7 @@ const recipes =[
     {
         title:"Honey Garlic Salmon",
         description:"Pan-seared salmon with a sweet and savory glaze",
-        img:"../images/photo-1467003909585-2f8a72700288.jpeg",
+        img:"./images/photo-1467003909585-2f8a72700288.jpeg",
         review:"4.5",
         prep:"10 min",
         cook:"5 min",
@@ -93,7 +93,7 @@ const recipes =[
     {
         title:"Shrimp Scampi",
         description:"Garlicky shrimp in white wine butter sauce",
-        img:"../images/scampi.jpeg",
+        img:"./images/scampi.jpeg",
         review:"4.8",
         prep:"10 min",
         cook:"15 min",
@@ -116,7 +116,7 @@ const recipes =[
     {
         title:"Teriyaki Chicken Bowl",
         description:"Sweet and savory chicken over rice with vegetables",
-        img:"../images/bowl.jpeg",
+        img:"./images/bowl.jpeg",
         review:"4.7",
         prep:"15 min",
         cook:"20 min",
@@ -139,7 +139,7 @@ const recipes =[
     {
         title:"Beef Tacos",
         description:"Flavorful Mexican tacos with seasoned ground beef",
-        img:"../images/taco.jpeg",
+        img:"./images/taco.jpeg",
         review:"4.6",
         prep:"15 min",
         cook:"20 min",
@@ -162,7 +162,7 @@ const recipes =[
     {
         title:"Chicken Tikka Masala",
         description:"Rich and creamy Indian curry with tender chicken pieces",
-        img:"../images/masalla.jpeg",
+        img:"./images/masalla.jpeg",
         review:"4.7",
         prep:"20 min",
         cook:"30 min",
